@@ -81,4 +81,4 @@ Correo Electrónico: matiasvejarr@gmail.com
 
 LinkedIn: [Matias Véjar](https://www.linkedin.com/in/matias-véjar-reyes-765b49162)
 
-Portafolio: [matiasvejarr.github.io](matiasvejarr.github.io)
+Portafolio: [matiasvejarr.github.io](https://matiasvejarr.github.io/)

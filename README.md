@@ -1,47 +1,84 @@
-# ¡Hola! Soy Matías Véjar 👋
+Matías Vejar Reyes
 
-Bienvenido a mi perfil. Soy desarrollador web Full Stack, apasionado por el código y el aprendizaje continuo. En este repositorio encontrarás mis proyectos más recientes y demostraciones de las tecnologías que estoy aprendiendo.
+Ingeniero en Bioinformática con Minor en Genómica | Aspirante a Desarrollador Full Stack
 
-## 🚀 Sobre mí
+  
 
-- **🌍 Ubicación**: Chile
-- **💻 Tecnología que uso**:
-  - **Frontend**: HTML, CSS, JavaScript, React, Vue
-  - **Backend**: Node.js, Express
-  - **Bases de datos**: MongoDB, MySQL
-  - **Otras herramientas**: Git, GitHub, Docker
-
-- **📚 Estoy aprendiendo**: 
-  - Mejorar mis habilidades en React y Node.js.
-  - Aprender sobre arquitecturas de microservicios.
-
-- **📝 Lo que me gusta hacer**:
-  - Desarrollar aplicaciones web.
-  - Crear soluciones eficientes y elegantes.
-
-## 📂 Mis proyectos
-
-### [🔗 Proyecto 1](https://matiasvejarr.github.io/proyecto1/)
-Descripción breve del proyecto: ¿Qué hace el proyecto? ¿Qué tecnologías usaste? ¿Por qué es interesante?
-
-### [🔗 Proyecto 2](https://matiasvejarr.github.io/proyecto2/)
-Descripción breve del proyecto: ¿Qué hace el proyecto? ¿Qué tecnologías usaste? ¿Qué desafíos enfrentaste?
-
-### [🔗 Proyecto 3](https://matiasvejarr.github.io/proyecto3/)
-Descripción breve del proyecto: ¿Qué hace el proyecto? ¿Qué tecnologías usaste? ¿Qué aprendiste?
-
-## 🛠️ Herramientas
-
-- **IDE**: Visual Studio Code
-- **Control de versiones**: Git, GitHub
-- **Otros**: Postman, Docker
-
-## 📞 Contacto
-
-- **Email**: matiasvejar@gmail.com
-- **LinkedIn**: [matias-vejar](https://www.linkedin.com/in/matias-v%C3%A9jar-reyes-765b49162/)
-- **Twitter**: [@matiasvejarr](https://twitter.com/matiasvejarr)
 
 ---
 
-¡Gracias por visitar mi perfil! Si tienes alguna pregunta o quieres colaborar en un proyecto, no dudes en contactarme.
+Sobre Mí
+
+Soy un ingeniero en bioinformática con un minor en genómica, actualmente enfocándome en expandir mis habilidades hacia el desarrollo full stack. Durante mi formación académica, adquirí conocimientos básicos en desarrollo web, incluyendo HTML, CSS, JavaScript, PHP, PostgreSQL y Bootstrap. Ahora, estoy comprometido en profundizar en estas áreas para convertirme en un desarrollador full stack competente.
+
+Habilidades Técnicas
+
+- Lenguajes de Programación:
+
+- Python (Intermedio)
+
+- R (Intermedio)
+
+- Bash (Intermedio)
+
+- C, C++, Java (Básico)
+
+
+Tecnologías y Herramientas:
+
+- Conda
+
+- Firebase (Recientemente iniciado)
+
+- PostgreSQL
+
+- MySQL
+
+
+
+Objetivos de Aprendizaje
+
+Mis metas a corto plazo incluyen:
+
+- Dominar Node.js para el desarrollo del lado del servidor.
+
+- Aprender React para construir interfaces de usuario dinámicas.
+
+- Profundizar en Firebase para gestión de bases de datos y autenticación.
+
+- Familiarizarme con bases de datos modernas y no relacionales.
+
+
+Roadmap de Desarrollo Full Stack
+
+A continuación, presento un plan de estudio estructurado para guiar mi progreso en el desarrollo full stack:
+```mermaid
+graph TD;
+    A[Fundamentos de Desarrollo Web] --> B[HTML, CSS y JavaScript]
+    B --> C[Control de Versiones con Git]
+    C --> D[Backend con Node.js y Express]
+    D --> E[Bases de Datos: PostgreSQL y MongoDB]
+    E --> F[Frontend con React]
+    F --> G[Autenticación y Autorización]
+    G --> H[Despliegue y DevOps]
+    H --> I[Pruebas y Mantenimiento]
+```
+
+Nota: Este roadmap es una guía flexible y se adaptará según avance en mi aprendizaje.
+
+Proyecto Actual
+
+Portafolio Personal: Actualmente, estoy desarrollando mi portafolio para mostrar mis proyectos y habilidades. Puedes verlo en mi repositorio de GitHub.
+
+
+Contribuciones y Colaboraciones
+
+Aunque no he participado en proyectos colaborativos hasta la fecha, estoy entusiasmado por unirme a iniciativas de código abierto y trabajar en equipo para enriquecer mi experiencia y aportar al desarrollo comunitario.
+
+Contacto
+
+Correo Electrónico: matiasvejarr@gmail.com
+
+LinkedIn: [Matias Véjar](https://www.linkedin.com/in/matias-véjar-reyes-765b49162)
+
+Portafolio: [matiasvejarr.github.io](matiasvejarr.github.io)

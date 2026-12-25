@@ -1,29 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <!-- Favicon estándar para navegadores -->
-    <link rel="icon" href="images/favicon.png" type="image/png">
-    <title>TaskNova - Gestor de Tareas</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matías · Bioinformática</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>TaskNova</h1>
-        <p id="userInfo"></p>
-        <button id="loginBtn" class="button button-primary">Iniciar Sesión con Google</button>
-        <button id="logoutBtn" class="button button-danger" style="display: none;">Cerrar Sesión</button>
-        
-        <div id="tasksContainer" style="display: none;">
-            <h2>Mis Tareas</h2>
-            <input type="text" id="taskInput" placeholder="Nueva tarea...">
-            <button id="addTaskBtn" class="button button-primary">Agregar Tarea</button>
-            <ul id="taskList"></ul>
-        </div>
-    </div>
-
-    <!-- Scripts de Firebase -->
-    <script type="module" src="app.js"></script>
+<header>
+  <h1>Matías Vejar</h1>
+  <p>Bioinformática: pregunto a los datos de expresión qué genes trabajan juntos.</p>
+  <div class="maduracion" aria-label="Estadios de maduración: verde, blanco, envero, rojo">
+    <span>Green</span><span>White</span><span>Turning</span><span>Red</span>
+  </div>
+</header>
+<main>
+  <h2>Proyectos</h2>
+  <div id="proyectos"></div>
+  <h2>Herramientas</h2>
+  <p>R, WGCNA, Python, Linux (Ubuntu Server), Git, JavaScript y Firebase.</p>
+  <h2>Sobre mí</h2>
+  <p>[Escribe aquí tu carrera, universidad, año y qué buscas: práctica, tesis o trabajo.]</p>
+  <h2>Contacto</h2>
+  <p><a href="https://github.com/matiasvejarr">GitHub</a></p>
+</main>
+<script src="proyectos.js"></script>
 </body>
 </html>

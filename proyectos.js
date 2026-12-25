@@ -1,11 +1,6 @@
 // Edita SOLO esta lista para agregar, quitar o cambiar proyectos.
 const proyectos = [
   {
-    nombre: "Coexpresión CAMTA–XTH en frutilla",
-    texto: "Análisis de RNA-seq en aquenio y receptáculo a lo largo de la maduración con WGCNA. En desarrollo.",
-    url: "https://github.com/matiasvejarr/fragaria-camta-xth"
-  },
-  {
     nombre: "TaskNova",
     texto: "Gestor de tareas con inicio de sesión de Google y Firestore.",
     url: "https://github.com/matiasvejarr/TaskNova"

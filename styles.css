@@ -7,4 +7,3 @@ h1 { font-size: 2.6rem; line-height: 1.1; margin: 0; }
 h2 { margin-top: 2.5rem; }
 h3 { margin-bottom: 0; }
 a { color: var(--enlace); }
-.maduracion { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; color: #17261c; font-size: .85rem; background: linear-gradient(90deg, #7fb069, #eef0d5, #f4a582, #e0526a); border-radius: 2rem; padding: .5rem 0; }

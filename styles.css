@@ -1,12 +1,18 @@
-:root { color-scheme: light dark; --fondo: #f6f8f7; --panel: #ffffff; --texto: #162320; --enlace: #1d6f4b; }
-@media (prefers-color-scheme: dark) { :root { --fondo: #0f1a17; --panel: #172621; --texto: #e4eee9; --enlace: #6fd3a5; } }
-body { margin: 0; background: var(--fondo); color: var(--texto); font: 1.05rem/1.6 system-ui, sans-serif; }
-header, main { max-width: 52rem; margin: auto; padding: 2rem 1.25rem; }
-h1 { font-size: 3.5rem; margin: 0; line-height: 1.1; }
-a { color: var(--enlace); }
-nav a { margin-right: 1.5rem; }
-#proyecto { background: var(--panel); padding: 1.5rem; border-left: 6px solid var(--enlace); }
-figure { margin: 1.5rem 0; }
-svg { width: 100%; }
-figcaption { font-size: .85rem; }
-section { margin-bottom: 2.5rem; }
+:root { color-scheme: light dark; --f: #f5f3ff; --p: #fff; --t: #1d1a39; }
+@media (prefers-color-scheme: dark) { :root { --f: #12102a; --p: #1e1b3f; --t: #eeeaff; } }
+body { margin: 0; background: var(--f); color: var(--t); font: 1rem/1.6 system-ui, sans-serif; }
+header { background: linear-gradient(120deg, #5b3df5, #d6336c, #e8590c); color: #fff; padding: 3rem 1.25rem; text-align: center; }
+h1 { font-size: 3rem; margin: 0; }
+main { max-width: 56rem; margin: auto; padding: 1.5rem; }
+a { color: #8b6dff; font-weight: 600; }
+button { border: 0; border-radius: 2rem; padding: .6rem 1.2rem; background: #5b3df5; color: #fff; cursor: pointer; }
+input, textarea, select { box-sizing: border-box; max-width: 100%; padding: .6rem; font: inherit; }
+textarea, input[type=range] { width: 100%; }
+.card, .datos div, #taskList li { background: var(--p); border-radius: 1rem; padding: 1.2rem; box-shadow: 0 6px 20px #0002; }
+.datos { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+.datos strong { display: block; font-size: 2rem; color: #d6336c; }
+.tabla { overflow-x: auto; } td, th { padding: .3rem .7rem; text-align: left; }
+.prot { font-family: monospace; max-width: 22rem; overflow-wrap: anywhere; font-size: .8rem; }
+#taskList { list-style: none; padding: 0; } #taskList li { display: flex; gap: 1rem; margin: .7rem 0; border-left: 8px solid #2ec4b6; }
+#taskList li.alta { border-color: #ff5d73; } #taskList li span { flex: 1; cursor: pointer; overflow-wrap: anywhere; } .done { text-decoration: line-through; opacity: .55; }
+progress { width: 100%; height: 1rem; accent-color: #d6336c; }

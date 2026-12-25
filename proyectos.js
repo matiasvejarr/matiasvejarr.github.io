@@ -3,7 +3,7 @@ const proyectos = [
   {
     nombre: "TaskNova",
     texto: "Gestor de tareas en JavaScript que guarda las tareas en el navegador.",
-    url: "https://github.com/matiasvejarr/TaskNova"
+    url: "https://matiasvejarr.github.io/TaskNova/"
   }
 ];
 

@@ -1,5 +1,6 @@
 // Edita SOLO esta lista para agregar, quitar o cambiar proyectos.
 const proyectos = [
+  { nombre: "Buscador de ORF en un plásmido", texto: "Recupera 9 de 10 genes anotados de pPCP1 (NC_005816) con un 60 % de precisión.", url: "https://matiasvejarr.github.io/orf-plasmido/" },
   {
     nombre: "TaskNova",
     texto: "Gestor de tareas en JavaScript que guarda las tareas en el navegador.",

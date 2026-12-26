@@ -11,7 +11,7 @@
 <p>Una gran parte de nuestro ADN está formada por fragmentos capaces de copiarse o cambiar de lugar. Se llaman <strong>elementos transponibles</strong>. La célula suele mantenerlos apagados usando pequeñas marcas químicas, que funcionan como interruptores.</p>
 <p><strong>La pregunta:</strong> en el cáncer de próstata, ¿esas marcas ayudan a explicar cuáles de estos fragmentos se activan?</p>
 <p><strong>Qué hice:</strong> analicé datos públicos de pacientes para ver qué fragmentos se estaban usando y dónde estaban tres de esas marcas, y luego crucé ambas cosas.</p>
-<p><strong>Qué encontré:</strong> ninguno de los fragmentos que parecían más activos tenía esas marcas. Una de ellas sí apareció en otros que no mostraban ese aumento. Es una pista, pero los datos no alcanzan para asegurar que la marca los apague.</p>
+<p><strong>Qué encontré:</strong> ninguno de los fragmentos que parecían más activos tenía esas marcas. Una de ellas sí apareció en otros que no mostraban ese aumento. Sin embargo, eso es compatible con el azar: los datos no permiten asegurar que la marca los apague.</p>
 <details><summary>Detalle técnico completo</summary>
 <h4>Datos</h4><p>Datos públicos de SRA: RNA-seq (BioProject PRJNA494345) y ChIP-seq (PRJNA494344) de 25 pacientes con cáncer de próstata. Por paciente: un RNA-seq y ChIP-seq de H3K4me3, H3K27me3 y H3K27ac, con sus controles input. Genoma de referencia: humano GRCh38.</p>
 <h4>Procesamiento</h4><ol>
@@ -30,8 +30,10 @@
 <section class="card"><h3>1. ORF Explorer</h3><p>Busca posibles genes dentro de una secuencia de ADN. Mueve el control: al exigir genes más largos aparecen menos candidatos.</p>
 <label>Largo mínimo: <b id="val">90</b> codones <input type="range" id="min" min="20" max="300" step="10" value="90" style="width:100%"></label>
 <div id="mapa"></div><p id="n"></p><p><a href="/orf-plasmido/">Abrir</a> · <a href="https://github.com/matiasvejarr/orf-plasmido">Código</a></p></section><br>
-<section class="card"><h3>2. Control de calidad FASTQ</h3><p>Revisa si las lecturas que entrega un secuenciador de ADN son confiables.</p><p><a href="/fastq/">Abrir</a></p></section><br>
-<section class="card"><h3>3. Alineador de secuencias</h3><p>Compara dos secuencias y muestra en qué se parecen.</p><p><a href="/alineador/">Abrir</a></p></section>
+<section class="card"><h3>2. Estadística de mi tesis en R</h3><p>Prueba de Fisher y cantidad esperada por azar.</p><p><a href="/analisis/#r">Abrir</a></p></section><br>
+<section class="card"><h3>3. Genes y ORF con SQL</h3><p>Cruce de genes anotados con ORF detectados.</p><p><a href="/analisis/#sql">Abrir</a></p></section><br>
+<section class="card"><h3>4. Control de calidad FASTQ</h3><p>Revisa si las lecturas que entrega un secuenciador de ADN son confiables.</p><p><a href="/fastq/">Abrir</a></p></section><br>
+<section class="card"><h3>5. Alineador de secuencias</h3><p>Compara dos secuencias y muestra en qué se parecen.</p><p><a href="/alineador/">Abrir</a></p></section>
 <p>Otros: <a href="/TaskNova/">TaskNova</a>, un gestor de tareas personal.</p>
 
 <h2>Experiencia</h2>

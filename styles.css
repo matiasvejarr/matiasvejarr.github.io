@@ -23,7 +23,7 @@ progress { width: 100%; height: 1rem; accent-color: #d6336c; }
 .chips li { border: 2px solid #7b6cf6; border-radius: 2rem; padding: .2rem 1rem; }
 /* Tema: cielo nocturno */
 :root { color-scheme: dark; --f: #070a18; --p: #111734cc; --t: #e8ebff; --fondo: #070a18; --texto: #e8ebff; --panel: #111734; --enlace: #9db8ff; }
-body { background: #070a18 url(/cielo.jpg) no-repeat right top / max(100%, 1100px) auto; color: #e8ebff; font: 1.05rem/1.7 system-ui, sans-serif; }
+body { background: linear-gradient(#070a1877, #070a18 1000px) no-repeat, url(/orion.jpg) no-repeat center top / max(100%, 1280px) auto, #070a18 url(/cielo.jpg) no-repeat right top / max(100%, 1100px) auto; color: #e8ebff; font: 1.05rem/1.7 system-ui, sans-serif; }
 header { background: none; border-bottom: 1px solid #ffffff22; }
 h1, h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: .01em; }
 h1 { font-size: clamp(2rem, 7vw, 3.2rem); }

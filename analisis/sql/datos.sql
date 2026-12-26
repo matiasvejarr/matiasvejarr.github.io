@@ -1,0 +1,28 @@
+-- Genes anotados de pPCP1 (NC_005816) y ORF detectados (mínimo 90 codones)
+CREATE TABLE gen(inicio INT, fin INT, hebra TEXT, producto TEXT);
+CREATE TABLE orf(inicio INT, fin INT, hebra TEXT);
+INSERT INTO gen VALUES(87,1109,'+','putative transposase');
+INSERT INTO gen VALUES(1106,1888,'+','transposase/IS protein');
+INSERT INTO gen VALUES(2925,3119,'+','putative replication regulatory protein');
+INSERT INTO gen VALUES(3486,3857,'+','hypothetical protein');
+INSERT INTO gen VALUES(4343,4780,'+','pesticin immunity protein');
+INSERT INTO gen VALUES(4815,5888,'-','pesticin');
+INSERT INTO gen VALUES(6005,6421,'+','hypothetical protein');
+INSERT INTO gen VALUES(6664,7602,'+','outer membrane protease');
+INSERT INTO gen VALUES(7789,8088,'-','putative transcriptional regulator');
+INSERT INTO gen VALUES(8088,8360,'-','hypothetical protein');
+INSERT INTO orf VALUES(87,1109,'+');
+INSERT INTO orf VALUES(1106,1888,'+');
+INSERT INTO orf VALUES(2831,3175,'-');
+INSERT INTO orf VALUES(3486,3857,'+');
+INSERT INTO orf VALUES(4343,4780,'+');
+INSERT INTO orf VALUES(4492,4764,'-');
+INSERT INTO orf VALUES(4815,5888,'-');
+INSERT INTO orf VALUES(5975,6265,'-');
+INSERT INTO orf VALUES(6005,6421,'+');
+INSERT INTO orf VALUES(6664,7602,'+');
+INSERT INTO orf VALUES(7789,8088,'-');
+INSERT INTO orf VALUES(8037,8321,'+');
+INSERT INTO orf VALUES(8088,8441,'-');
+INSERT INTO orf VALUES(8766,9044,'+');
+INSERT INTO orf VALUES(9265,9558,'-');

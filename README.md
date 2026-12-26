@@ -1,3 +1,3 @@
-# Portafolio de Matias
+# Portafolio de Matías Vejar Reyes
 
 https://matiasvejarr.github.io

@@ -16,3 +16,8 @@ textarea, input[type=range] { width: 100%; }
 #taskList { list-style: none; padding: 0; } #taskList li { display: flex; gap: 1rem; margin: .7rem 0; border-left: 8px solid #2ec4b6; }
 #taskList li.alta { border-color: #ff5d73; } #taskList li span { flex: 1; cursor: pointer; overflow-wrap: anywhere; } .done { text-decoration: line-through; opacity: .55; }
 progress { width: 100%; height: 1rem; accent-color: #d6336c; }
+.hero img { border-radius: 50%; border: 4px solid #fff; }
+.hero nav { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+.hero nav a { color: #fff; border: 2px solid #fff; border-radius: 2rem; padding: .3rem 1.2rem; text-decoration: none; }
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; }
+.chips li { border: 2px solid #7b6cf6; border-radius: 2rem; padding: .2rem 1rem; }

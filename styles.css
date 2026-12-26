@@ -23,7 +23,7 @@ progress { width: 100%; height: 1rem; accent-color: #d6336c; }
 .chips li { border: 2px solid #7b6cf6; border-radius: 2rem; padding: .2rem 1rem; }
 /* Tema: cielo nocturno */
 :root { color-scheme: dark; --f: #070a18; --p: #111734cc; --t: #e8ebff; --fondo: #070a18; --texto: #e8ebff; --panel: #111734; --enlace: #9db8ff; }
-body { background: radial-gradient(1px 1px at 20px 30px,#fff,#0000) 0 0/190px 170px, radial-gradient(1px 1px at 90px 120px,#aac4ff,#0000) 0 0/260px 230px, radial-gradient(60rem 40rem at 90% 8%,#6b2d7a55,#0000), radial-gradient(50rem 40rem at 0% 55%,#1d4e8955,#0000), #070a18; color: #e8ebff; font: 1.05rem/1.7 system-ui, sans-serif; }
+body { background: #070a18 url(/cielo.jpg) no-repeat right top / max(100%, 1100px) auto; color: #e8ebff; font: 1.05rem/1.7 system-ui, sans-serif; }
 header { background: none; border-bottom: 1px solid #ffffff22; }
 h1, h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: .01em; }
 h1 { font-size: clamp(2rem, 7vw, 3.2rem); }
@@ -37,3 +37,8 @@ input, textarea, select { background: #0b1026; color: #e8ebff; border: 1px solid
 .orion { width: min(260px, 70%); }
 .orion text { fill: #aab4e8; font: 13px system-ui, sans-serif; }
 summary { cursor: pointer; color: #9db8ff; }
+header { border: 0; text-shadow: 0 2px 12px #000a; }
+header.hero { padding: 5rem 1.25rem 4rem; }
+table { border-collapse: collapse; display: block; overflow-x: auto; }
+th, td { border-bottom: 1px solid #ffffff22; padding: .3rem .8rem; text-align: left; }
+details h4 { margin: 1.5rem 0 .3rem; color: #ffc98b; }

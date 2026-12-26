@@ -3,7 +3,7 @@
 <meta name="description" content="Portafolio de Matías Véjar Reyes, Ingeniero Civil en Bioinformática de la Universidad de Talca."><link rel="stylesheet" href="styles.css"></head><body>
 <header class="hero"><img src="https://github.com/matiasvejarr.png" alt="Foto de Matías Véjar Reyes" width="140" height="140">
 <h1>Matías Véjar Reyes</h1><p>Ingeniero Civil en Bioinformática · Universidad de Talca</p>
-<nav><a href="https://www.linkedin.com/in/matiasvejarreyes/">LinkedIn</a><a href="https://github.com/matiasvejarr">GitHub</a><a href="mailto:matiasvejarr@gmail.com">Correo</a></nav><svg class="orion" viewBox="0 0 400 480" role="img" aria-label="Constelación de Orión vista desde Chile"><defs><radialGradient id="m42"><stop offset="0" stop-color="#ff8fd0" stop-opacity=".8"/><stop offset="1" stop-color="#7a3b8f" stop-opacity="0"/></radialGradient></defs><circle cx="218" cy="155" r="55" fill="url(#m42)"/><polyline fill="none" stroke="#9db8ff55" points="205,440 305,385 240,225 208,240 176,254 115,360 205,440"/><polyline fill="none" stroke="#9db8ff55" points="240,225 270,50 95,75 176,254"/><circle cx="305" cy="385" r="7" fill="#ffb27a"/><text x="275" y="370">Betelgeuse</text><circle cx="115" cy="360" r="5" fill="#cfe0ff"/><circle cx="205" cy="440" r="3" fill="#cfe0ff"/><circle cx="240" cy="225" r="4" fill="#dbe6ff"/><circle cx="208" cy="240" r="4" fill="#dbe6ff"/><circle cx="176" cy="254" r="4" fill="#dbe6ff"/><circle cx="270" cy="50" r="4" fill="#cfe0ff"/><circle cx="95" cy="75" r="8" fill="#a9c8ff"/><text x="65" y="60">Rigel</text><circle cx="215" cy="180" r="2" fill="#fff"/><circle cx="218" cy="155" r="2" fill="#fff"/><circle cx="220" cy="135" r="2" fill="#fff"/></svg></header>
+<nav><a href="https://www.linkedin.com/in/matiasvejarreyes/">LinkedIn</a><a href="https://github.com/matiasvejarr">GitHub</a><a href="mailto:matiasvejarr@gmail.com">Correo</a></nav></header>
 <main>
 <section><h2>Sobre mí</h2><p>Soy Ingeniero Civil en Bioinformática, con minor en Genómica Integrativa. Uso programación para analizar datos biológicos, como ADN y ARN, y busco trabajar en bioinformática, investigación o análisis de datos.</p></section>
 
@@ -12,7 +12,18 @@
 <p><strong>La pregunta:</strong> en el cáncer de próstata, ¿esas marcas ayudan a explicar cuáles de estos fragmentos se activan?</p>
 <p><strong>Qué hice:</strong> analicé datos públicos de pacientes para ver qué fragmentos se estaban usando y dónde estaban tres de esas marcas, y luego crucé ambas cosas.</p>
 <p><strong>Qué encontré:</strong> ninguno de los fragmentos que parecían más activos tenía esas marcas. Una de ellas sí apareció en otros que no mostraban ese aumento. Es una pista, pero los datos no alcanzan para asegurar que la marca los apague.</p>
-<details><summary>Detalle técnico</summary><p>RNA-seq y ChIP-seq (H3K4me3, H3K27me3, H3K27ac) desde SRA. FastQC, Trimmomatic, Bowtie2, MACS2, DiffBind, SQUiRE, TEcandidates y BEDTools. 90 elementos con fold change mayor a 1, ninguno con marcas; 38 sin ese cambio con H3K27ac. Sin significancia estadística para concluir una asociación.</p></details>
+<details><summary>Detalle técnico completo</summary>
+<h4>Datos</h4><p>Datos públicos de SRA: RNA-seq (BioProject PRJNA494345) y ChIP-seq (PRJNA494344) de 25 pacientes con cáncer de próstata. Por paciente: un RNA-seq y ChIP-seq de H3K4me3, H3K27me3 y H3K27ac, con sus controles input. Genoma de referencia: humano GRCh38.</p>
+<h4>Procesamiento</h4><ol>
+<li>Control de calidad y filtrado de lecturas: FastQC y Trimmomatic (calidad Phred mínima 20).</li>
+<li>Expresión de elementos transponibles (TE): predicción con TEcandidates y SQUiRE; expresión diferencial entre los grupos caso y control con SQUiRE.</li>
+<li>ChIP-seq: alineamiento con Bowtie2, detección de picos con MACS 2.2.7.1 (q ≤ 0,05) y unión diferencial con DiffBind.</li>
+<li>Cruce de coordenadas entre TE y picos con BEDTools.</li></ol>
+<h4>Criterio de clasificación</h4><p>«Sobreexpresado»: log2 del fold change mayor que 1 (más del doble). «Sin cambio»: entre −1 y 1. La clasificación usa solo la magnitud del cambio: ningún TE alcanzó un valor p ajustado menor que 0,05.</p>
+<h4>TE según clase y marca H3K27ac</h4><table><tr><th>Clase</th><th>Sobreexpresados con H3K27ac</th><th>Sobreexpresados sin H3K27ac</th><th>Sin cambio con H3K27ac</th><th>Sin cambio sin H3K27ac</th></tr><tr><td>LTR</td><td>0</td><td>24</td><td>18</td><td>5.069</td></tr><tr><td>LINE</td><td>0</td><td>49</td><td>10</td><td>9.561</td></tr><tr><td>SINE</td><td>0</td><td>12</td><td>10</td><td>11.813</td></tr><tr><td>ADN</td><td>0</td><td>5</td><td>0</td><td>3.050</td></tr><tr><td>Total</td><td>0</td><td>90</td><td>38</td><td>29.493</td></tr></table>
+<p>H3K4me3 y H3K27me3: ninguna intersección con los TE analizados.</p>
+<h4>Genes que se superponen con esos TE</h4><table><tr><th>Gen</th><th>Grupo de TE</th><th>log2FC del gen</th><th>p ajustado</th></tr><tr><td>WFDC12</td><td>LTR sobreexpresado, sin marca</td><td>1,09</td><td>0,45</td></tr><tr><td>BTNL9</td><td>LINE sobreexpresado, sin marca</td><td>1,10</td><td>0,35</td></tr><tr><td>ZNF208</td><td>LINE sobreexpresado, sin marca</td><td>1,30</td><td>0,39</td></tr><tr><td>KCNJ3</td><td>LINE sobreexpresado, sin marca</td><td>1,26</td><td>0,39</td></tr><tr><td>HSD17B6</td><td>LTR y SINE sin cambio, con marca</td><td>−1,18</td><td>0,43</td></tr></table>
+<h4>Conclusión y límites</h4><p>La prueba exacta de Fisher no mostró una asociación significativa entre H3K27ac y la expresión de TE. La hipótesis de correlación no quedó demostrada. Solo se evaluaron tres marcas de histonas en un conjunto de datos.</p></details>
 <p><a href="https://repositorio.utalca.cl/repositorio/items/abc1bb3d-04e1-4714-a3ed-26f5d3136cf0">Leer la tesis</a></p></section>
 
 <h2>Proyectos</h2>

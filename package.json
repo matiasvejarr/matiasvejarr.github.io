@@ -1,0 +1,10 @@
+{
+  "name": "matiasvejarr-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "npx eslint .",
+    "build": "npm run build",
+    "test": "echo \"No tests\"",
+    "dev": "npm start"
+  }
+}

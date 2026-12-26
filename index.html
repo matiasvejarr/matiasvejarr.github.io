@@ -3,32 +3,32 @@
 <meta name="description" content="Portafolio de Matías Véjar Reyes, Ingeniero Civil en Bioinformática de la Universidad de Talca."><link rel="stylesheet" href="styles.css"></head><body>
 <header class="hero"><img src="https://github.com/matiasvejarr.png" alt="Foto de Matías Véjar Reyes" width="140" height="140">
 <h1>Matías Véjar Reyes</h1><p>Ingeniero Civil en Bioinformática · Universidad de Talca</p>
-<nav><a href="https://www.linkedin.com/in/matiasvejarreyes/">LinkedIn</a><a href="https://github.com/matiasvejarr">GitHub</a><a href="mailto:matiasvejarr@gmail.com">Correo</a></nav></header>
+<nav><a href="https://www.linkedin.com/in/matiasvejarreyes/">LinkedIn</a><a href="https://github.com/matiasvejarr">GitHub</a><a href="mailto:matiasvejarr@gmail.com">Correo</a></nav><svg class="orion" viewBox="0 0 400 480" role="img" aria-label="Constelación de Orión vista desde Chile"><defs><radialGradient id="m42"><stop offset="0" stop-color="#ff8fd0" stop-opacity=".8"/><stop offset="1" stop-color="#7a3b8f" stop-opacity="0"/></radialGradient></defs><circle cx="218" cy="155" r="55" fill="url(#m42)"/><polyline fill="none" stroke="#9db8ff55" points="205,440 305,385 240,225 208,240 176,254 115,360 205,440"/><polyline fill="none" stroke="#9db8ff55" points="240,225 270,50 95,75 176,254"/><circle cx="305" cy="385" r="7" fill="#ffb27a"/><text x="275" y="370">Betelgeuse</text><circle cx="115" cy="360" r="5" fill="#cfe0ff"/><circle cx="205" cy="440" r="3" fill="#cfe0ff"/><circle cx="240" cy="225" r="4" fill="#dbe6ff"/><circle cx="208" cy="240" r="4" fill="#dbe6ff"/><circle cx="176" cy="254" r="4" fill="#dbe6ff"/><circle cx="270" cy="50" r="4" fill="#cfe0ff"/><circle cx="95" cy="75" r="8" fill="#a9c8ff"/><text x="65" y="60">Rigel</text><circle cx="215" cy="180" r="2" fill="#fff"/><circle cx="218" cy="155" r="2" fill="#fff"/><circle cx="220" cy="135" r="2" fill="#fff"/></svg></header>
 <main>
-<section><h2>Perfil</h2><p>Ingeniero Civil en Bioinformática con minor en Genómica Integrativa. Experiencia en análisis de RNA-seq y ChIP-seq, elementos transponibles y marcas epigenéticas en entornos GNU/Linux. Busco desarrollarme en bioinformática, investigación y análisis de datos.</p></section>
-<section class="card"><h2>Tesis de pregrado (2021)</h2>
-<h3>Relación entre marcas epigenéticas y actividad transcripcional en elementos transponibles</h3>
-<p>Integré RNA-seq y ChIP-seq (H3K4me3, H3K27me3 y H3K27ac) de muestras de pacientes con cáncer de próstata, a partir de datos públicos de SRA.</p>
-<ul class="chips"><li>FastQC</li><li>Trimmomatic</li><li>Bowtie2</li><li>MACS2</li><li>DiffBind</li><li>SQUiRE</li><li>TEcandidates</li><li>BEDTools</li></ul>
-<div class="datos"><div><strong>90</strong>elementos con fold change mayor a 1</div><div><strong>0</strong>de ellos con las marcas estudiadas</div><div><strong>38</strong>sin ese cambio, con H3K27ac</div></div>
-<p>Resultado exploratorio: se observaron indicios de relación entre H3K27ac y retrotransposones, sin significancia estadística que permita concluirlo.</p>
-<p><a href="https://repositorio.utalca.cl/repositorio/items/abc1bb3d-04e1-4714-a3ed-26f5d3136cf0">Ver en el repositorio de la Universidad de Talca</a></p></section><br>
-<section class="card"><h2>ORF Explorer</h2>
-<p>Mueve el control y observa cómo cambian los genes detectados en un plásmido de <i>Yersinia pestis</i>.</p>
-<label>Mínimo <b id="val">90</b> codones <input type="range" id="min" min="20" max="300" step="10" value="90"></label>
-<div id="mapa"></div><p id="n"></p>
-<p><a href="/orf-plasmido/">Abrir la herramienta</a> · <a href="https://github.com/matiasvejarr/orf-plasmido">Código</a></p></section>
-<br>
-<section class="card"><h2>TaskNova</h2><p>Gestor de tareas con prioridades, filtros y barra de avance.</p>
-<p><a href="/TaskNova/">Abrir la app</a> · <a href="https://github.com/matiasvejarr/TaskNova">Código</a></p></section>
-<br><section class="card"><h2>Control de calidad FASTQ</h2><p>Calidad por posición, GC y largo de lecturas de secuenciación.</p><p><a href="/fastq/">Abrir</a></p></section>
-<br><section class="card"><h2>Alineador de secuencias</h2><p>Alineamiento global y local paso a resultado, con colores.</p><p><a href="/alineador/">Abrir</a></p></section>
+<section><h2>Sobre mí</h2><p>Soy Ingeniero Civil en Bioinformática, con minor en Genómica Integrativa. Uso programación para analizar datos biológicos, como ADN y ARN, y busco trabajar en bioinformática, investigación o análisis de datos.</p></section>
+
+<section class="card"><h2>Mi tesis: los «genes saltarines» y el cáncer de próstata</h2>
+<p>Una gran parte de nuestro ADN está formada por fragmentos capaces de copiarse o cambiar de lugar. Se llaman <strong>elementos transponibles</strong>. La célula suele mantenerlos apagados usando pequeñas marcas químicas, que funcionan como interruptores.</p>
+<p><strong>La pregunta:</strong> en el cáncer de próstata, ¿esas marcas ayudan a explicar cuáles de estos fragmentos se activan?</p>
+<p><strong>Qué hice:</strong> analicé datos públicos de pacientes para ver qué fragmentos se estaban usando y dónde estaban tres de esas marcas, y luego crucé ambas cosas.</p>
+<p><strong>Qué encontré:</strong> ninguno de los fragmentos que parecían más activos tenía esas marcas. Una de ellas sí apareció en otros que no mostraban ese aumento. Es una pista, pero los datos no alcanzan para asegurar que la marca los apague.</p>
+<details><summary>Detalle técnico</summary><p>RNA-seq y ChIP-seq (H3K4me3, H3K27me3, H3K27ac) desde SRA. FastQC, Trimmomatic, Bowtie2, MACS2, DiffBind, SQUiRE, TEcandidates y BEDTools. 90 elementos con fold change mayor a 1, ninguno con marcas; 38 sin ese cambio con H3K27ac. Sin significancia estadística para concluir una asociación.</p></details>
+<p><a href="https://repositorio.utalca.cl/repositorio/items/abc1bb3d-04e1-4714-a3ed-26f5d3136cf0">Leer la tesis</a></p></section>
+
+<h2>Proyectos</h2>
+<section class="card"><h3>1. ORF Explorer</h3><p>Busca posibles genes dentro de una secuencia de ADN. Mueve el control: al exigir genes más largos aparecen menos candidatos.</p>
+<label>Largo mínimo: <b id="val">90</b> codones <input type="range" id="min" min="20" max="300" step="10" value="90" style="width:100%"></label>
+<div id="mapa"></div><p id="n"></p><p><a href="/orf-plasmido/">Abrir</a> · <a href="https://github.com/matiasvejarr/orf-plasmido">Código</a></p></section><br>
+<section class="card"><h3>2. Control de calidad FASTQ</h3><p>Revisa si las lecturas que entrega un secuenciador de ADN son confiables.</p><p><a href="/fastq/">Abrir</a></p></section><br>
+<section class="card"><h3>3. Alineador de secuencias</h3><p>Compara dos secuencias y muestra en qué se parecen.</p><p><a href="/alineador/">Abrir</a></p></section>
+<p>Otros: <a href="/TaskNova/">TaskNova</a>, un gestor de tareas personal.</p>
+
 <h2>Experiencia</h2>
 <p><strong>Práctica profesional · Centro de Bioinformática y Simulación Molecular</strong><br>Enero a febrero de 2021. Análisis de elementos transponibles y marcas epigenéticas; scripts en R y Bash.</p>
 <p><strong>Ayudante · Universidad de Talca</strong><br>Ensamble y Anotación de Genomas (2020) y Biofísica (2017).</p>
 <p><strong>Censista · Instituto Nacional de Estadísticas</strong><br>Marzo a julio de 2024. Levantamiento de datos en terreno con resguardo de calidad y confidencialidad.</p>
 <h2>Habilidades</h2>
-<h3>Programación</h3><ul class="chips"><li>Python</li><li>R</li><li>Bash</li><li>SQL</li><li>PHP</li><li>HTML y CSS</li></ul>
+<h3>Programación</h3><ul class="chips"><li>Python</li><li>R</li><li>Bash</li><li>SQL</li></ul>
 <h3>Bioinformática</h3><ul class="chips"><li>RNA-seq</li><li>ChIP-seq</li><li>DNA-seq</li><li>Ensamble y anotación</li><li>Samtools</li><li>BEDTools</li><li>Bowtie2</li><li>ABySS</li><li>MACS2</li></ul>
 <h3>Sistemas y bases de datos</h3><ul class="chips"><li>GNU/Linux</li><li>Windows</li><li>UniProt</li><li>GenBank</li><li>PROSITE</li></ul>
 <h2>Formación</h2><p><strong>Ingeniería Civil en Bioinformática</strong> (2021)<br><strong>Minor en Genómica Integrativa</strong><br>Universidad de Talca</p>
@@ -44,4 +44,5 @@ function ver() {
   document.getElementById('n').textContent = o.length + ' ORF detectados (en gris, los genes anotados)';
 }
 s.oninput = ver; ver();
-</script></body></html>
+</script>
+</body></html>
